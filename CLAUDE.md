@@ -4,6 +4,8 @@ Decentralized smart wristband network: location tracking, group coordination and
 
 Target hardware: ESP32-S3 with an SX1262 LoRa radio.
 
+The current firmware (`platformio.ini`, `src/`, `include/`) is a radar screen on a classic ESP32 (not S3) with a GC9A01 display, built with PlatformIO and Arduino. It has no radio and uses simulated data. Keep `src/radar_scene.h` free of hardware and Arduino code.
+
 ## Skills
 
 - Firmware work: use `esp32-firmware-engineer` if installed, otherwise `esp32`.
